@@ -32,4 +32,4 @@ ___
 
 ## Microservices Interaction Diagram:
 
-![scheme](https://github.com/Patisson-Company/Patisson-Company/wiki/assets/scheme.jpg)
+![scheme](https://github.com/user-attachments/assets/7d88a016-995f-4cc2-bc3b-5b2ccf611ef3)
